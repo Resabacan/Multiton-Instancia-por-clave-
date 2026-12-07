@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6" fill="none" stroke="#26354a" stroke-width="1.5"/></marker>
+<style>.t{font:18px Arial;fill:#172337}.s{font:15px Arial;fill:#172337}.a{fill:#e1efff;stroke:#26354a;stroke-width:2;rx:8}.life{stroke:#7b8796;stroke-width:2;stroke-dasharray:7 6}.m{stroke:#26354a;stroke-width:2;fill:none;marker-end:url(#ar)}.n{fill:#fff6d9;stroke:#c99b31;stroke-width:1.5;rx:8}</style></defs>
+<rect width="1200" height="760" fill="#f7f9fc"/>
+<text x="600" y="42" text-anchor="middle" class="t" font-size="26" font-weight="bold">Diagrama de secuencia - Multiton TendaK</text>
+<rect class="a" x="80" y="85" width="220" height="55"/><text class="t" x="190" y="119" text-anchor="middle">Principal</text>
+<rect class="a" x="490" y="85" width="260" height="55"/><text class="t" x="620" y="119" text-anchor="middle">ConfiguracionCarrito</text>
+<path class="life" d="M190 140 V690 M620 140 V690"/>
+<path class="m" d="M190 190 H620"/><text class="s" x="405" y="180" text-anchor="middle">obtener("NORMAL")</text>
+<path class="m" d="M620 235 H190"/><text class="s" x="405" y="225" text-anchor="middle">crea y devuelve instancia NORMAL</text>
+<path class="m" d="M190 285 H620"/><text class="s" x="405" y="275" text-anchor="middle">obtener(" normal ")</text>
+<path class="m" d="M620 330 H190"/><text class="s" x="405" y="320" text-anchor="middle">devuelve la misma instancia</text>
+<path class="m" d="M190 380 H620"/><text class="s" x="405" y="370" text-anchor="middle">obtener("PRACTICA")</text>
+<path class="m" d="M620 425 H190"/><text class="s" x="405" y="415" text-anchor="middle">crea y devuelve instancia diferente</text>
+<path class="m" d="M190 475 H620"/><text class="s" x="405" y="465" text-anchor="middle">obtener("CARRERA")</text>
+<path class="m" d="M620 520 H190"/><text class="s" x="405" y="510" text-anchor="middle">lanza ClaveConfiguracionNoValidaException</text>
+<path class="m" d="M190 570 H620"/><text class="s" x="405" y="560" text-anchor="middle">liberarInstancia("NORMAL")</text>
+<path class="m" d="M620 615 H190"/><text class="s" x="405" y="605" text-anchor="middle">elimina NORMAL del registro</text>
+<rect class="n" x="70" y="655" width="1060" height="70"/>
+<text class="s" x="95" y="685">Al volver a solicitar NORMAL se crea una instancia nueva; las demás claves permanecen registradas.</text>
+</svg>

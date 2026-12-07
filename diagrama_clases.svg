@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6" fill="none" stroke="#26354a" stroke-width="1.5"/></marker>
+<style>.b{fill:#fff;stroke:#26354a;stroke-width:2;rx:10}.h{fill:#dcecff;stroke:#26354a;stroke-width:2}.t{font:18px Arial;fill:#172337}.s{font:15px Arial;fill:#172337}.l{stroke:#26354a;stroke-width:2;fill:none;marker-end:url(#a)}</style></defs>
+<rect width="1100" height="620" fill="#f5f8fc"/>
+<text x="550" y="42" text-anchor="middle" class="t" font-size="26" font-weight="bold">Diagrama de clases - Multiton TendaK</text>
+<rect class="b" x="335" y="115" width="430" height="300"/>
+<path class="h" d="M345 115 H755 V160 H345 Z"/>
+<text class="t" x="550" y="145" text-anchor="middle" font-weight="bold">ConfiguracionCarrito</text>
+<text class="s" x="360" y="195">- INSTANCIAS: Map&lt;String, ConfiguracionCarrito&gt;</text>
+<text class="s" x="360" y="225">- VELOCIDADES_PERMITIDAS: Map&lt;String, Integer&gt;</text>
+<text class="s" x="360" y="255">- clave: String</text>
+<text class="s" x="360" y="285">- velocidadMaxima: int</text>
+<path d="M350 305 H750" stroke="#26354a" stroke-width="1"/>
+<text class="s" x="360" y="340">- ConfiguracionCarrito(clave, velocidad)</text>
+<text class="s" x="360" y="370">+ obtener(clave): ConfiguracionCarrito</text>
+<text class="s" x="360" y="400">+ liberarInstancia(clave) / liberarTodas()</text>
+
+<rect class="b" x="45" y="185" width="220" height="135"/>
+<path class="h" d="M55 185 H255 V230 H55 Z"/>
+<text class="t" x="155" y="215" text-anchor="middle" font-weight="bold">Principal</text>
+<text class="s" x="65" y="265">+ main(args)</text>
+<text class="s" x="65" y="295">Solicita perfiles</text>
+
+<rect class="b" x="835" y="185" width="220" height="135"/>
+<path class="h" d="M845 185 H1045 V230 H845 Z"/>
+<text class="t" x="945" y="215" text-anchor="middle" font-weight="bold">Excepción</text>
+<text class="s" x="855" y="265">ClaveConfiguracion</text>
+<text class="s" x="855" y="295">NoValidaException</text>
+
+<path class="l" d="M265 250 H330"/>
+<text class="s" x="270" y="235">solicita</text>
+<path class="l" d="M765 270 H830"/>
+<text class="s" x="770" y="250">lanza si inválida</text>
+<path class="l" d="M550 415 V480"/>
+<text class="s" x="565" y="455">mantiene instancias por clave</text>
+<rect class="b" x="330" y="480" width="440" height="90"/>
+<text class="t" x="550" y="515" text-anchor="middle" font-weight="bold">Registro interno de instancias</text>
+<text class="s" x="550" y="545" text-anchor="middle">PRACTICA | NORMAL | DEMOSTRACION</text>
+</svg>
